@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خطوات التفعيل</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+    <style>
+        /* تأسيس الصفحة */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Tajawal', sans-serif;
+            background-color: #121212; /* خلفية داكنة فخمة */
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* الحاوية الرئيسية */
+        .container {
+            width: 100%;
+            max-width: 600px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        /* رأس الصفحة */
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            margin-top: 20px;
+        }
+
+        .header h1 {
+            font-size: 1.8rem;
+            font-weight: 900;
+            color: #f5f5f5;
+            letter-spacing: -0.5px;
+        }
+
+        .header p {
+            color: #888;
+            font-size: 0.95rem;
+            margin-top: 5px;
+        }
+
+        /* تصميم كرت الخطوة */
+        .step-card {
+            background-color: #1e1e1e;
+            border-radius: 16px;
+            padding: 20px;
+            border: 1px solid #333;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            transition: transform 0.2s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-2px);
+            border-color: #444;
+        }
+
+        /* عنوان الخطوة */
+        .step-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            color: #fff;
+        }
+
+        /* رقم الخطوة */
+        .step-number {
+            background: linear-gradient(135deg, #007AFF, #0056b3);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 0.9rem;
+            margin-left: 10px;
+            font-weight: bold;
+        }
+
+        /* الصورة داخل الخطوة */
+        .step-image {
+            width: 100%;
+            border-radius: 12px;
+            object-fit: contain; /* تم التعديل لتناسب الصور بالكامل */
+            background-color: #000; /* خلفية سوداء لو أبعاد الصورة مختلفة */
+            border: 1px solid #2a2a2a;
+        }
+
+        /* صندوق التنبيه السفلي */
+        .alert-box {
+            background-color: rgba(255, 59, 48, 0.1);
+            border: 1px solid rgba(255, 59, 48, 0.3);
+            border-radius: 12px;
+            padding: 15px;
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 40px;
+        }
+
+        .alert-title {
+            color: #ff453a;
+            font-weight: 800;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+            display: block;
+        }
+
+        .alert-text {
+            color: #ffb3b3;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="header">
+            <h1>الرجاء اتباع الخطوات التالية</h1>
+            <p>أكمل الخطوات بالترتيب لضمان النجاح</p>
+        </div>
+
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">1</span>
+                الخطوة الأولى
+            </div>
+            <img src="https://raw.githubusercontent.com/gnesvas/step1/main/image1.png" class="step-image" alt="الخطوة الأولى">
+        </div>
+
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">2</span>
+                الخطوة الثانية
+            </div>
+            <img src="https://raw.githubusercontent.com/gnesvas/step2/main/image2.png" class="step-image" alt="الخطوة الثانية">
+        </div>
+
+        <div class="step-card">
+            <div class="step-title">
+                <span class="step-number">3</span>
+                الخطوة الثالثة
+            </div>
+            <img src="https://raw.githubusercontent.com/gnesvas/step3/main/image3.png" class="step-image" alt="الخطوة الثالثة">
+        </div>
+
+        <div class="alert-box">
+            <span class="alert-title">⚠️ تنبيه هام</span>
+            <span class="alert-text">يجب تنفيذ هذه الخطوات بدقة وبالترتيب الصحيح لضمان الحصول على النتيجة المطلوبة.</span>
+        </div>
+
+    </div>
+
+</body>
+</html>
